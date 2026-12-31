@@ -1,0 +1,5333 @@
+[
+  {
+    "id": "mp-old-age",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "National old-age pension",
+    "department": "MP Social Justice Department",
+    "post": null,
+    "noticeNumber": "IGNOAPS · 356",
+    "qualification": "MP residents aged 60 or above from eligible BPL households.",
+    "instructions": "Prepare these proofs for the pension portal or a local service centre. Take original documents for checks.",
+    "source": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=356&pointvalue=x&status=JanSeva",
+    "apply": "https://socialsecurity.mp.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "age",
+        "label": "Proof of age",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "bpl",
+        "label": "BPL ration card",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-disability",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "National disability pension",
+    "department": "MP Social Justice Department",
+    "post": null,
+    "noticeNumber": "IGNDPS · 358",
+    "qualification": "MP applicants aged 18–79 in BPL households with severe disability meeting the 80% criterion.",
+    "instructions": "Check eligibility with the local office before sending medical records. Use the pension portal or a local service centre.",
+    "source": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=358&pointvalue=x&status=JanSeva",
+    "apply": "https://socialsecurity.mp.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "age",
+        "label": "Proof of age",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "bpl",
+        "label": "BPL ration card",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate issued by the competent medical authority",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-assistance",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Assistance for multiple or intellectual disabilities",
+    "department": "MP Social Justice Department",
+    "post": null,
+    "noticeNumber": "MP · 365",
+    "qualification": "MP residents over six who meet the scheme’s disability criteria.",
+    "instructions": "Prepare the age, residency and disability evidence. The local office checks the certificate and any additional requirements.",
+    "source": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=365&pointvalue=x&status=JanSeva",
+    "apply": "https://socialsecurity.mp.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "age",
+        "label": "Proof of age",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate issued by the competent medical authority",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "residence",
+        "label": "Proof of MP residence",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Bring the original proofs to the office",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-worker",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Construction worker registration",
+    "department": "MP Labour Department",
+    "post": null,
+    "noticeNumber": "BOCW · 327",
+    "qualification": "Construction workers aged 18–60 with at least 90 days of construction work in the last year.",
+    "instructions": "Use the prescribed registration form. Take two prints of your passport photo to the service centre.",
+    "source": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=327&pointvalue=x&status=JanSeva",
+    "apply": "https://www.mpedistrict.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "The scheme lists a registration charge separately from the application fee. Confirm it at the centre.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "age",
+        "label": "Proof of age",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "work",
+        "label": "Evidence of 90 days of construction work",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use an employer, local body or another authority recognised in the scheme.",
+        "when": null
+      },
+      {
+        "slot": "registration",
+        "label": "Signed registration form and two photos",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-mmvy",
+    "kind": "SCHOLARSHIP",
+    "region": "MP",
+    "name": "Mukhyamantri Medhavi Vidyarthi Yojana",
+    "department": "MP Technical Education Department",
+    "post": null,
+    "noticeNumber": "MMVY · 878",
+    "qualification": "MP students qualifying under the applicable board, income and higher education criteria.",
+    "instructions": "For preparation only. Verify the current session and course on the state portal. Complete any identity checks yourself.",
+    "source": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?Schemeid=878&pointvalue=0&status=BySchemeFor",
+    "apply": "https://scholarshipportal.mp.nic.in/MedhaviChhatra/Medhavi_New/Default.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "COURSE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "QUALIFICATION",
+        "choices": [],
+        "required": false,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "marks",
+        "label": "Class 12 marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "entrance",
+        "label": "Qualifying examination scorecard",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "income",
+        "label": "Income certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "MP domicile certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fees",
+        "label": "Institution fee receipt",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Aadhaar for identity verification on the official portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Keep this with you. Do not send login details to the shop.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-residence",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Domicile certificate",
+    "department": "MP General Administration Department",
+    "post": null,
+    "noticeNumber": "MP e-District · 6.1",
+    "qualification": "For applicants seeking an MP residence certificate for a legal requirement.",
+    "instructions": "Use the declaration from the official service page. Confirm the service and district before sending. The applicant handles the portal login personally.",
+    "source": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+    "apply": "https://mpedistrict.gov.in/MPL/index.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee for your submission channel. An assisted service centre may charge separately.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "declaration",
+        "label": "Signed residence self-declaration",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the MP e-District declaration for service 6.1.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/Domicile_Declaration_From.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mp-income",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Income certificate",
+    "department": "MP General Administration Department",
+    "post": null,
+    "noticeNumber": "MP e-District · 6.2",
+    "qualification": "For applicants seeking an income certificate for a legal requirement.",
+    "instructions": "Use the declaration from the official service page. Confirm the service and district before sending. The applicant handles the portal login personally.",
+    "source": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+    "apply": "https://mpedistrict.gov.in/MPL/index.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee for your submission channel. An assisted service centre may charge separately.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "declaration",
+        "label": "Signed self-declaration of income",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "State your income in the official service 6.2 form.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/Income_Declaration_From.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mp-caste",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Caste certificate",
+    "department": "MP General Administration Department",
+    "post": "SC / ST",
+    "noticeNumber": "MP e-District · 6.3-A",
+    "qualification": "Select the SC / ST service if it applies to you. Check the official list of acceptable family records. Use only the evidence needed for your case.",
+    "instructions": "Use the declaration from the official service page. Confirm the service and district before sending. The applicant handles the portal login personally.",
+    "source": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+    "apply": "https://mpedistrict.gov.in/MPL/index.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee for your submission channel. An assisted service centre may charge separately.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "family",
+        "label": "One accepted record of community status",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "A family property record showing caste, or a qualifying relative’s caste certificate issued after 1996 by the revenue authority. Check which relatives qualify.",
+        "when": null
+      },
+      {
+        "slot": "residence",
+        "label": "Family residence evidence for Madhya Pradesh",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "The reference year for this service is 1950. Check the permitted school, employment, voter or family property records from before or after that date.",
+        "when": null
+      },
+      {
+        "slot": "education",
+        "label": "Copies of the applicant’s educational certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "declaration",
+        "label": "Declaration of caste and residence date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the declaration for this category.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/SCST_DeclarationForm.pdf"
+      },
+      {
+        "slot": "other-state",
+        "label": "Other-state residence proof, where applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If using Aadhaar, the portal asks for the first eight digits to be masked. Do not send a full Aadhaar number.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-caste-obc",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Caste certificate",
+    "department": "MP General Administration Department",
+    "post": "Other Backward Classes (OBC)",
+    "noticeNumber": "MP e-District · 6.3-B",
+    "qualification": "Select the Other Backward Classes (OBC) service if it applies to you. Check the official list of acceptable family records. Use only the evidence needed for your case.",
+    "instructions": "Use the declaration from the official service page. Confirm the service and district before sending. The applicant handles the portal login personally.",
+    "source": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+    "apply": "https://mpedistrict.gov.in/MPL/index.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee for your submission channel. An assisted service centre may charge separately.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "family",
+        "label": "One accepted record of community status",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "A family property record showing caste, or a qualifying relative’s caste certificate issued after 1996 by the revenue authority. Check which relatives qualify.",
+        "when": null
+      },
+      {
+        "slot": "residence",
+        "label": "Family residence evidence for Madhya Pradesh",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "The reference year for this service is 1984. Check the permitted school, employment, voter or family property records from before or after that date.",
+        "when": null
+      },
+      {
+        "slot": "education",
+        "label": "Copies of the applicant’s educational certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "declaration",
+        "label": "Declaration of caste and residence date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the declaration for this category.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/OBC_DeclarationForm.pdf"
+      },
+      {
+        "slot": "income",
+        "label": "Income evidence",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Check the permitted revenue or employer letter and affidavit options.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/Income_Declaration_From.pdf"
+      },
+      {
+        "slot": "land",
+        "label": "Certified agricultural land details",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For the listed family members, check what is needed for land area and location with the local revenue officer.",
+        "when": null
+      },
+      {
+        "slot": "other-state",
+        "label": "Other-state residence proof, where applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If using Aadhaar, the portal asks for the first eight digits to be masked. Do not send a full Aadhaar number.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-caste-dnt",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Caste certificate",
+    "department": "MP General Administration Department",
+    "post": "Denotified, nomadic and semi-nomadic communities",
+    "noticeNumber": "MP e-District · 6.3-C",
+    "qualification": "Select the Denotified, nomadic and semi-nomadic communities service if it applies to you. Check the official list of acceptable family records. Use only the evidence needed for your case.",
+    "instructions": "Use the declaration from the official service page. Confirm the service and district before sending. The applicant handles the portal login personally.",
+    "source": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=0F9LlJXcr6TCW4+ocqKik4gLQI5ZvzSmB6UajatNtF88gcBrLel1AJfD6H4aa/ijqVo4Yxb9in0=",
+    "apply": "https://mpedistrict.gov.in/MPL/index.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee for your submission channel. An assisted service centre may charge separately.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "family",
+        "label": "One accepted record of community status",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use an available qualifying family certificate, education or service record, ration card or land record.",
+        "when": null
+      },
+      {
+        "slot": "residence",
+        "label": "Proof of current residence in Madhya Pradesh",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "education",
+        "label": "Copies of the applicant’s educational certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "declaration",
+        "label": "Declaration of caste and residence date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the declaration for this category.",
+        "when": null,
+        "templateUrl": "https://mpedistrict.gov.in/static/docs/Vimukt_DeclarationForm.pdf"
+      },
+      {
+        "slot": "other-state",
+        "label": "Other-state residence proof, where applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If using Aadhaar, the portal asks for the first eight digits to be masked. Do not send a full Aadhaar number.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-ladli",
+    "kind": "SERVICE",
+    "region": "MP",
+    "name": "Ladli Behna Yojana",
+    "department": "MP Women and Child Development",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Check eligibility and registration dates with the local office.",
+    "instructions": "In-person identity checks and a live photo are required. The shop cannot complete them for you.",
+    "source": "https://cmladlibahna.mp.gov.in/FAQ.aspx",
+    "apply": "https://cmladlibahna.mp.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": true,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "samagra",
+        "label": "Samagra details, Aadhaar and your own phone",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Live photograph and e-KYC at the authorised centre",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mp-esb-group5-nurse",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPESB Group 5 recruitment 2026",
+    "department": "MP Employees Selection Board",
+    "post": "Staff Nurse",
+    "noticeNumber": "MPESB Group 5 · 2026",
+    "qualification": "Nursing eligibility and registration vary by post code.",
+    "instructions": "Archived round. The board’s revised schedule controls the deadline. Use the prescribed combined template for the photograph, signature and handwriting.",
+    "source": "https://esb.mp.gov.in/Rulebooks/RB_2026/Group5_RuleBook_2026_12_03_2026.pdf",
+    "apply": "https://esb.mp.gov.in/student_dashboard.htm",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-03-15T18:30:00Z",
+    "closesAt": "2026-03-30T18:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "See the category, paper and portal charges in the rulebook.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "QUALIFICATION",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CATEGORY",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CENTRE",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "template",
+        "label": "Photo, signature and two handwritten lines",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "proof",
+        "label": "Original certificates for verification",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "eci-new",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "New voter registration",
+    "department": "Election Commission of India",
+    "post": null,
+    "noticeNumber": "Form 6",
+    "qualification": "First-time applicants eligible to enrol in the electoral roll.",
+    "instructions": "Use self-attested copies and a recent unsigned colour photo with a white background. Check the qualifying date before applying.",
+    "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+    "apply": "https://voters.eci.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISABILITY",
+        "choices": [
+          "No",
+          "Yes"
+        ],
+        "required": false,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "age",
+        "label": "Self-attested birth or age proof",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "residence",
+        "label": "Self-attested proof of ordinary residence",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use an accepted document for the address, following the name and family rules in the instructions.",
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate, if available",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "DISABILITY",
+          "value": "Yes"
+        }
+      },
+      {
+        "slot": "signature",
+        "label": "Sign or give a thumb impression during final submission",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "eci-shift",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Voter address change",
+    "department": "Election Commission of India",
+    "post": null,
+    "noticeNumber": "Form 8",
+    "qualification": "An enrolled voter who has moved to a new residence.",
+    "instructions": "Provide the document for the new address. Keep your voter ID number for the official portal.",
+    "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf",
+    "apply": "https://voters.eci.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "ADDRESS",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "residence",
+        "label": "Self-attested proof of ordinary residence",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use an accepted document for the address, following the name and family rules in the instructions.",
+        "when": null
+      },
+      {
+        "slot": "epic",
+        "label": "Voter ID details for the official form",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "eci-correct",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Voter record correction",
+    "department": "Election Commission of India",
+    "post": null,
+    "noticeNumber": "Form 8",
+    "qualification": "An enrolled voter who needs a correction.",
+    "instructions": "Choose the change you need. Proof must support the corrected entry. For several changes, check the combined application on the official form.",
+    "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf",
+    "apply": "https://voters.eci.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "APPLICATION_TYPE",
+        "choices": [
+          "Name",
+          "Date of birth",
+          "Address",
+          "Photo",
+          "Other"
+        ],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Date of birth"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "slot": "proof",
+        "label": "Self-attested proof of the correction",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a photograph change, provide the new photo as specified by ECI.",
+        "when": null
+      },
+      {
+        "slot": "epic",
+        "label": "Existing voter ID details",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "eci-replacement",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Voter ID replacement",
+    "department": "Election Commission of India",
+    "post": null,
+    "noticeNumber": "Form 8",
+    "qualification": "An enrolled voter with a lost or damaged voter card.",
+    "instructions": "For a lost card, provide the police report. Return the old card if you still have it.",
+    "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf",
+    "apply": "https://voters.eci.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "APPLICATION_TYPE",
+        "choices": [
+          "Lost",
+          "Damaged"
+        ],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "police",
+        "label": "Police report or FIR for lost voter card",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Lost"
+        }
+      },
+      {
+        "slot": "epic",
+        "label": "Return the old card to the electoral office",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Damaged"
+        }
+      }
+    ]
+  },
+  {
+    "id": "instant-pan",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Instant e-PAN",
+    "department": "Income Tax Department",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Adults without an existing PAN, with valid Aadhaar and access to the linked phone. Other eligibility rules apply.",
+    "instructions": "No scanned uploads are required for this service. Enter your own identity details and OTP directly on the income tax portal.",
+    "source": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/Instant%20e-PAN-faq",
+    "apply": "https://www.incometax.gov.in/iec/foportal/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "linked",
+        "label": "Keep your Aadhaar-linked phone with you",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "pan-individual",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "PAN allotment · Indian resident",
+    "department": "Income Tax Department",
+    "post": null,
+    "noticeNumber": "Form 93",
+    "qualification": "Resident Indian citizens applying for a PAN as individuals, using the physical document route.",
+    "instructions": "Refer to the current list of accepted evidence and the separate date-of-birth rules. Photos and signatures on the physical form must follow its instructions.",
+    "source": "https://tinpan.proteantech.in/downloads/pan/download/Form%2093.pdf",
+    "apply": "https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "PARENT",
+        "choices": [],
+        "required": false,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "identity",
+        "label": "Proof of identity",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "address",
+        "label": "Proof of present address",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "sign",
+        "label": "Bring signed forms and two printed photographs",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "passport-fresh",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Fresh passport · adult",
+    "department": "Ministry of External Affairs",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Indian adults applying for a normal fresh passport. Special cases have extra requirements.",
+    "instructions": "Use the Document Advisor to check your case. Present originals and self-attested copies at the passport appointment.",
+    "source": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+    "apply": "https://www.passportindia.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "APPLICATION_TYPE",
+        "choices": [
+          "Non-ECR claim",
+          "ECR"
+        ],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "address",
+        "label": "Proof of present address",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "non-ecr",
+        "label": "Evidence of Non-ECR eligibility",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Non-ECR claim"
+        }
+      },
+      {
+        "slot": "appointment",
+        "label": "Original documents at your passport appointment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "passport-reissue",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Passport reissue · expiry",
+    "department": "Ministry of External Affairs",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Adult applicants with an expiring passport, no lost or damaged passport and no change of name.",
+    "instructions": "Review special observations and the address on your passport. Take the original and prescribed self-attested pages to the appointment.",
+    "source": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+    "apply": "https://www.passportindia.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "RESIDENCY",
+        "choices": [
+          "Unchanged address",
+          "New address"
+        ],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "passport-pages",
+        "label": "Required self-attested passport pages",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Check the booklet for the first, last, observation and extension pages relevant to your passport.",
+        "when": null
+      },
+      {
+        "slot": "address",
+        "label": "Proof of present address",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "RESIDENCY",
+          "value": "New address"
+        }
+      },
+      {
+        "slot": "old",
+        "label": "Original passport at the appointment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "learner-licence",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Learner’s licence",
+    "department": "Ministry of Road Transport and Highways",
+    "post": null,
+    "noticeNumber": "Form 2",
+    "qualification": "New Indian applicants for a private vehicle. Age and vehicle class rules apply.",
+    "instructions": "Choose your state in Sarathi. Use the same evidence for age and address if accepted. The RTO may ask for additional documents or a medical form.",
+    "source": "https://mparivahan.parivahan.gov.in/docs/Form-2.pdf",
+    "apply": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "VEHICLE",
+        "choices": [
+          "Motorcycle",
+          "Light motor vehicle"
+        ],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "APPLICATION_TYPE",
+        "choices": [
+          "Separate proofs",
+          "Combined proof"
+        ],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "age",
+        "label": "Age proof or combined age and address proof",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "address",
+        "label": "Proof of present address",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Separate proofs"
+        }
+      },
+      {
+        "slot": "fitness",
+        "label": "Fitness declaration or medical certificate as applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "form",
+        "label": "Complete Form 2, medical and state-specific steps in Sarathi",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "licence-renewal",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Driving licence renewal",
+    "department": "Ministry of Road Transport and Highways",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Existing licence holders. Transport and age-related rules apply.",
+    "instructions": "Complete Form 2. Check fitness requirements in your state. A late renewal may require another test.",
+    "source": "https://mparivahan.parivahan.gov.in/mstatic/english/dl-info-renewal-dl.html",
+    "apply": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "VEHICLE",
+        "choices": [
+          "Non-transport",
+          "Transport"
+        ],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "APPLICATION_TYPE",
+        "choices": [
+          "Up to 40",
+          "Over 40"
+        ],
+        "required": true,
+        "when": {
+          "field": "VEHICLE",
+          "value": "Non-transport"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "slot": "licence",
+        "label": "Current driving licence",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fitness",
+        "label": "Form 1 · physical fitness declaration",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "VEHICLE",
+          "value": "Non-transport"
+        }
+      },
+      {
+        "slot": "medical",
+        "label": "Form 1A · medical certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "VEHICLE",
+          "value": "Transport"
+        }
+      },
+      {
+        "slot": "age-medical",
+        "label": "Form 1A · medical certificate for age criteria",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": {
+          "field": "APPLICATION_TYPE",
+          "value": "Over 40"
+        }
+      },
+      {
+        "slot": "form",
+        "label": "Form 2 on the licensing portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "vehicle-noc",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Vehicle no-objection certificate",
+    "department": "Ministry of Road Transport and Highways",
+    "post": null,
+    "noticeNumber": "Form 28",
+    "qualification": "Private vehicle owners applying to their previous registering authority.",
+    "instructions": "Use the certified RC and insurance copies. State-specific identification, chassis and engine evidence may also be needed.",
+    "source": "https://mparivahan.parivahan.gov.in/mstatic/english/rc-info-no-objection.html",
+    "apply": "https://vahan.parivahan.gov.in/vahanservice/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "rc",
+        "label": "Certified registration certificate copy",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "insurance",
+        "label": "Certified insurance copy",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "tax",
+        "label": "Up-to-date road tax evidence",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "puc",
+        "label": "Valid pollution control certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "form",
+        "label": "Signed Form 28 and any state-specific evidence",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "duplicate-rc",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Duplicate RC · lost certificate",
+    "department": "Ministry of Road Transport and Highways",
+    "post": null,
+    "noticeNumber": "Form 26",
+    "qualification": "Private vehicle owners who lost their registration certificate.",
+    "instructions": "Report the loss to the police and registration authority. State-specific affidavit, insurance, identity and vehicle evidence can also be required.",
+    "source": "https://mparivahan.parivahan.gov.in/mstatic/english/rc-info-duplicate-rc.html",
+    "apply": "https://vahan.parivahan.gov.in/vahanservice/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [
+      {
+        "key": "STATE",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "DISTRICT",
+        "choices": [],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "report",
+        "label": "Police certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "puc",
+        "label": "Valid pollution control certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "insurance",
+        "label": "Current insurance proof, if required",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "form",
+        "label": "Form 26 and local RTO requirements",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "pm-kisan",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "PM-Kisan registration",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Eligible farmer families under current scheme conditions.",
+    "instructions": "Use the official registration portal for identity verification. Confirm state-specific land documentation on the portal before sharing anything.",
+    "source": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+    "apply": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": true,
+    "portalFee": null,
+    "feesNote": "Check the current portal fee before approving the request.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "auth",
+        "label": "Complete identity verification yourself",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "udyam",
+    "kind": "SERVICE",
+    "region": "CENTRAL",
+    "name": "Udyam registration",
+    "department": "Ministry of MSME",
+    "post": null,
+    "noticeNumber": null,
+    "qualification": "Eligible micro, small and medium enterprises.",
+    "instructions": "Registration is free on the government portal. Direct self-registration only. No documents or login details are requested here.",
+    "source": "https://udyamregistration.gov.in/Important.aspx",
+    "apply": "https://udyamregistration.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": null,
+    "closesAt": null,
+    "informationOnly": true,
+    "portalFee": 0,
+    "feesNote": "No government application fee listed. Shop assistance is separate.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "auth",
+        "label": "Use your own identity verification on the government portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cbi-dsp-2027",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "CBI departmental examination 2027",
+    "department": "Union Public Service Commission",
+    "post": "Deputy Superintendent of Police",
+    "noticeNumber": "15/01/2026-E.I(B)",
+    "qualification": "Only eligible departmental CBI candidates under the notified service rules. This is not open recruitment.",
+    "instructions": "Prepare the common application proofs. Check your service rules and the portal modules for additional claims. A certified hard copy must reach CBI HQ through the prescribed channel by 20 January 2027.",
+    "source": "https://www.upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-15T18:30:00Z",
+    "closesAt": "2027-01-05T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Verify any applicable charges in the examination-specific module.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "QUALIFICATION",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CATEGORY",
+        "choices": [
+          "General",
+          "SC",
+          "ST",
+          "OBC",
+          "EWS"
+        ],
+        "required": true,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Qualification certificate or marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Applicable category evidence",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "service",
+        "label": "Department certification and hard copy through the proper channel",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds-1-2027-ima",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "Combined Defence Services I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Indian Military Academy",
+    "noticeNumber": "04/2027",
+    "qualification": "Degree from a recognised university or equivalent. Other conditions are in the academy-specific rules.",
+    "instructions": "Check the notice for the age, service preference and qualification rules for this academy.",
+    "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹200 for this round. Women and SC/ST candidates were exempt.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "QUALIFICATION",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CATEGORY",
+        "choices": [
+          "General",
+          "SC",
+          "ST",
+          "OBC",
+          "EWS"
+        ],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CENTRE",
+        "choices": [],
+        "required": false,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Degree or provisional certificate and semester marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Final-year applicants should check the deadline for proof of passing.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "college",
+        "label": "Bonafide certificate from the university or college",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For final-year applicants attending the SSB interview.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Matriculation and degree records with copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Take marksheets for all years or semesters to the SSB.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds-1-2027-ina",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "Combined Defence Services I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Indian Naval Academy",
+    "noticeNumber": "04/2027",
+    "qualification": "An engineering degree or a BSc with Physics as a core or elective subject, with Physics and Mathematics at 10+2. See section 3(c) of the notice.",
+    "instructions": "Check the notice for the age, service preference and qualification rules for this academy.",
+    "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹200 for this round. Women and SC/ST candidates were exempt.",
+    "fields": [
+      {
+        "key": "DOB",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "QUALIFICATION",
+        "choices": [],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CATEGORY",
+        "choices": [
+          "General",
+          "SC",
+          "ST",
+          "OBC",
+          "EWS"
+        ],
+        "required": true,
+        "when": null
+      },
+      {
+        "key": "CENTRE",
+        "choices": [],
+        "required": false,
+        "when": null
+      }
+    ],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Degree or provisional certificate and semester marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Final-year applicants should check the deadline for proof of passing.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "college",
+        "label": "Bonafide certificate from the university or college",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For final-year applicants attending the SSB interview.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Matriculation and degree records with copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Take marksheets for all years or semesters to the SSB.",
+        "when": null
+      },
+      {
+        "slot": "subjects",
+        "label": "Class 12 marksheet showing Physics and Mathematics",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If required for your route to eligibility.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mpidc-junior-engineer-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPIDC special recruitment · Divyangjan",
+    "post": "Junior Engineer · Civil or Electrical",
+    "department": "MP Industrial Development Corporation",
+    "noticeNumber": "193/MPIDC/Estt./S.N.-17/2026/15033",
+    "qualification": "MP domicile, valid employment registration and a qualifying benchmark disability. Diploma in civil or electrical engineering. The post covers the disability categories listed in row 1 of the notice.",
+    "instructions": "Paper application only. Use Annexure One, sign it and attach self-attested copies. Deliver in person or by registered post to the Managing Director, MPIDC, 21 Arera Hills, Bhopal 462011. The application must arrive before the deadline.",
+    "source": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf",
+    "apply": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf#page=10",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-11-24T18:30:00Z",
+    "closesAt": "2026-12-28T12:30:00Z",
+    "informationOnly": true,
+    "portalFee": null,
+    "feesNote": "Check the original notice with the office before applying.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "application",
+        "label": "Completed and signed application with a recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use Annexure One on pages 10–12.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "High school certificate or mark sheet showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Civil or electrical engineering diploma and marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include the earlier academic records listed in section 6 that apply to you.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "registration",
+        "label": "Current district employment registration certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Digital disability certificate from the UDID portal",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Check the permanent disability threshold and post-specific eligibility in the notice.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Applicable MP caste or EWS certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For OBC non-creamy layer claims, also attach the Annexure Two declaration.",
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer NOC for government, semi-government or PSU employees",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "higher",
+        "label": "Additional academic records for any higher qualification claimed",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original certificates for verification if selected",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mpidc-assistant-1-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPIDC special recruitment · Divyangjan",
+    "post": "Assistant Grade I",
+    "department": "MP Industrial Development Corporation",
+    "noticeNumber": "193/MPIDC/Estt./S.N.-17/2026/15033",
+    "qualification": "MP domicile, valid employment registration and a qualifying benchmark disability. A degree from a recognised university. The post is for blindness or low vision as specified in the notice.",
+    "instructions": "Paper application only. Use Annexure One, sign it and attach self-attested copies. Deliver in person or by registered post to the Managing Director, MPIDC, 21 Arera Hills, Bhopal 462011. The application must arrive before the deadline.",
+    "source": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf",
+    "apply": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf#page=10",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-11-24T18:30:00Z",
+    "closesAt": "2026-12-28T12:30:00Z",
+    "informationOnly": true,
+    "portalFee": null,
+    "feesNote": "Check the original notice with the office before applying.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "application",
+        "label": "Completed and signed application with a recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use Annexure One on pages 10–12.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "High school certificate or mark sheet showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Graduation certificate and mark sheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include the earlier academic records listed in section 6 that apply to you.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "registration",
+        "label": "Current district employment registration certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Digital disability certificate from the UDID portal",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Check the permanent disability threshold and post-specific eligibility in the notice.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Applicable MP caste or EWS certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For OBC non-creamy layer claims, also attach the Annexure Two declaration.",
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer NOC for government, semi-government or PSU employees",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "higher",
+        "label": "Additional academic records for any higher qualification claimed",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original certificates for verification if selected",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mpidc-assistant-2-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPIDC special recruitment · Divyangjan",
+    "post": "Assistant Grade II",
+    "department": "MP Industrial Development Corporation",
+    "noticeNumber": "193/MPIDC/Estt./S.N.-17/2026/15033",
+    "qualification": "MP domicile, valid employment registration and a qualifying benchmark disability. Class 12 plus the specified stenography or computer application credential and online work skills. Check the locomotor disability categories in the notice.",
+    "instructions": "Paper application only. Use Annexure One, sign it and attach self-attested copies. Deliver in person or by registered post to the Managing Director, MPIDC, 21 Arera Hills, Bhopal 462011. The application must arrive before the deadline.",
+    "source": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf",
+    "apply": "https://sws.invest.mp.gov.in/strapi/uploads/applications_Invited_for_Junior_Engineer_Assistant_Grade_I_and_Assistant_Grade_II_Divyangjan_473ed22f30.pdf#page=10",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-11-24T18:30:00Z",
+    "closesAt": "2026-12-28T12:30:00Z",
+    "informationOnly": true,
+    "portalFee": null,
+    "feesNote": "Check the original notice with the office before applying.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "application",
+        "label": "Completed and signed application with a recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use Annexure One on pages 10–12.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "High school certificate or mark sheet showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Class 12 and relevant stenography or computer qualification records",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include the earlier academic records listed in section 6 that apply to you.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "registration",
+        "label": "Current district employment registration certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Digital disability certificate from the UDID portal",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Check the permanent disability threshold and post-specific eligibility in the notice.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Applicable MP caste or EWS certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For OBC non-creamy layer claims, also attach the Annexure Two declaration.",
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer NOC for government, semi-government or PSU employees",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "higher",
+        "label": "Additional academic records for any higher qualification claimed",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original certificates for verification if selected",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-legal-counsel-2026",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "department": "Union Public Service Commission",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹25 where applicable. Women, SC, ST and PwBD candidates are exempt. Confirm the amount in the portal.",
+    "fields": [],
+    "name": "UPSC recruitment · Ministry of Law and Justice",
+    "post": "Assistant Legislative Counsel · Grade IV",
+    "noticeNumber": "UPSC 15/2026 · 26121501212",
+    "qualification": "A recognised law degree or equivalent and one qualifying route in the notice. Check the service, practice, or postgraduate teaching and research requirements, including the definition of a qualified practitioner.",
+    "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
+    "opensAt": "2026-12-11T18:30:00Z",
+    "closesAt": "2027-01-01T12:30:00Z",
+    "instructions": "This is a fresh application. Applicants for the cancelled vacancy 26091202226 must reapply. Prepare the proofs for the applicable UPSC account and vacancy modules. The shop receives one PDF. On UPSC, attach each proof separately in its own field. Keep your registration and application numbers.",
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent clear photograph",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Follow the UPSC photo specifications for the common application.",
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Sign three times vertically on white paper in black ink.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "Class 10 certificate or mark sheet showing birth date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "See the notice for accepted alternatives if your board omits the date.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Law degree and relevant academic records",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "Include your postgraduate award for the teaching or research route. Use provisional proof with all mark sheets if permitted.",
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "Signed proof of the qualifying service or legal practice",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "Use the prescribed certificates for your route. Cover the full period and responsibilities being claimed.",
+        "when": null
+      },
+      {
+        "slot": "equivalence",
+        "label": "Official equivalence order if claiming an equivalent qualification",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Category, disability or age-relaxation evidence for any claim",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include all applicable declarations and supporting certificates in the prescribed format.",
+        "when": null
+      },
+      {
+        "slot": "name-change",
+        "label": "Proof of any name change",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "employment",
+        "label": "Employer certification for government service, if applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "other-claims",
+        "label": "Evidence for additional qualifications or other claims",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Live photo during the common application",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The candidate must be present.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Application printout and original proofs if called for interview",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-railway-psychology-2027",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "department": "Union Public Service Commission",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹25 where applicable. Women, SC, ST and PwBD candidates are exempt. Confirm the amount in the portal.",
+    "fields": [],
+    "name": "UPSC recruitment · Railway Board",
+    "post": "Junior Scientific Officer (Psychology)",
+    "noticeNumber": "UPSC 16/2026 · 26121601426",
+    "qualification": "Master’s in psychology or equivalent, plus two years of relevant practical experience. Check the specified testing, counselling and selection duties and eligible institutions in the notice.",
+    "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+    "opensAt": "2027-01-13T18:30:00Z",
+    "closesAt": "2027-02-03T12:30:00Z",
+    "instructions": "Prepare the proofs for the applicable UPSC account and vacancy modules. The shop receives one PDF. On UPSC, attach each proof separately in its own field. Keep your registration and application numbers.",
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent clear photograph",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Follow the UPSC photo specifications for the common application.",
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Sign three times vertically on white paper in black ink.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "Class 10 certificate or mark sheet showing birth date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "See the notice for accepted alternatives if your board omits the date.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Psychology master’s degree or equivalent",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "If relying on a provisional certificate, include all relevant mark sheets.",
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "Signed experience certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "Include the prescribed dates, pay and duties for the full experience claimed.",
+        "when": null
+      },
+      {
+        "slot": "equivalence",
+        "label": "Official equivalence order if claiming an equivalent qualification",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Category, disability or age-relaxation evidence for any claim",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include all applicable declarations and supporting certificates in the prescribed format.",
+        "when": null
+      },
+      {
+        "slot": "name-change",
+        "label": "Proof of any name change",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "employment",
+        "label": "Employer certification for government service, if applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "other-claims",
+        "label": "Evidence for additional qualifications or other claims",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Live photo during the common application",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The candidate must be present.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Application printout and original proofs if called for interview",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-veterinary-officer-2027",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "department": "Union Public Service Commission",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹25 where applicable. Women, SC, ST and PwBD candidates are exempt. Confirm the amount in the portal.",
+    "fields": [],
+    "name": "UPSC recruitment · Delhi Development Department",
+    "post": "Veterinary Officer",
+    "noticeNumber": "UPSC 16/2026 · 26121602126",
+    "qualification": "A veterinary qualification recognised under the first or second schedule of the Indian Veterinary Council Act and registration with a state veterinary council or the Veterinary Council of India.",
+    "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+    "opensAt": "2027-01-13T18:30:00Z",
+    "closesAt": "2027-02-03T12:30:00Z",
+    "instructions": "Prepare the proofs for the applicable UPSC account and vacancy modules. The shop receives one PDF. On UPSC, attach each proof separately in its own field. Keep your registration and application numbers.",
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent clear photograph",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Follow the UPSC photo specifications for the common application.",
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Sign three times vertically on white paper in black ink.",
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "Class 10 certificate or mark sheet showing birth date",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "See the notice for accepted alternatives if your board omits the date.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Recognised veterinary qualification",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": "If using provisional proof, include all relevant mark sheets.",
+        "when": null
+      },
+      {
+        "slot": "registration",
+        "label": "Veterinary council registration certificate",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "equivalence",
+        "label": "Official equivalence order if claiming an equivalent qualification",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Category, disability or age-relaxation evidence for any claim",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include all applicable declarations and supporting certificates in the prescribed format.",
+        "when": null
+      },
+      {
+        "slot": "name-change",
+        "label": "Proof of any name change",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "employment",
+        "label": "Employer certification for government service, if applicable",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "other-claims",
+        "label": "Evidence for additional qualifications or other claims",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Live photo during the common application",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The candidate must be present.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Application printout and original proofs if called for interview",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-management-assistant-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC contract recruitment 2026",
+    "post": "Management Assistant · HR",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/2026 · MPOnline 285",
+    "qualification": "Graduate with an MBA in Human Resources, a one-year computer diploma and at least five years of HR experience at the specified level. Age 30 to 55 on 1 July 2026.",
+    "instructions": "Select exam 285 on MPOnline. Attach copies for your age, qualifications, experience and applicable claims. Keep originals for the interview.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/285",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=jYXMaOhNEmzEFqKLGN85Fg==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2026-12-27T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "Check the fee on MPOnline before payment.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Graduation degree or marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "mba",
+        "label": "MBA in Human Resources certificate or marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "computer",
+        "label": "One-year computer diploma",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "HR work experience certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Show at least five years in an eligible organisation at Manager level or above.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a benchmark disability claim, use the prescribed certificate from the competent authority.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original education and experience certificates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Bring these with your original proof of age and applicable category documents to the interview.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer’s no-objection certificate",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For candidates in government, semi-government or public sector employment.",
+        "when": null
+      },
+      {
+        "slot": "affidavit",
+        "label": "Declaration about pending cases and past employment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The interview panel takes this affidavit.",
+        "when": null
+      },
+      {
+        "slot": "status",
+        "label": "Affidavit or certificate of widowhood or divorce",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Only where applicable.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-agm-technical-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC recruitment 2026",
+    "post": "Assistant General Manager · Technical",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/26 · MPOnline 293",
+    "qualification": "BE or BTech in Civil Engineering from an AICTE-approved institute, Assistant Engineer level or equivalent and at least ten years of experience. Maximum age 63 on 1 July 2026. Check the rulebook for retired candidates.",
+    "instructions": "Select Assistant General Manager (Technical) under MPOnline exam 293. Follow the first rulebook on pages 1–5. Pay the application fee within the application window.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=YcnJ6eLbmf8tBrh3Q3Z+yA==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2027-01-03T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": 25000,
+    "feesNote": "₹250 processing fee payable on MPOnline. Check the receipt before paying again.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Civil Engineering degree and marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "Work experience certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include equivalent post details and at least ten years of experience, especially in road and bridge projects.",
+        "when": null
+      },
+      {
+        "slot": "postgraduate",
+        "label": "Postgraduate degree or marksheets",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If claiming additional qualification marks.",
+        "when": null
+      },
+      {
+        "slot": "retirement",
+        "label": "Retirement or service record",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If claiming preference based on previous government or public sector service.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original education and experience certificates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Bring these with your original proof of age and applicable category documents to the interview.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer’s no-objection certificate",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For candidates in government, semi-government or public sector employment.",
+        "when": null
+      },
+      {
+        "slot": "affidavit",
+        "label": "Declaration about pending cases and past employment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The interview panel takes this affidavit.",
+        "when": null
+      },
+      {
+        "slot": "status",
+        "label": "Affidavit or certificate of widowhood or divorce",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Only where applicable.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-agm-electrical-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC recruitment 2026",
+    "post": "Assistant General Manager · Electrical",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/26 · MPOnline 293",
+    "qualification": "BE or BTech in Electrical Engineering from an AICTE-approved institute, Assistant Engineer level or equivalent and at least ten years of experience. Maximum age 63 on 1 July 2026. Check the rulebook for retired candidates.",
+    "instructions": "Select Assistant General Manager (Electrical) under MPOnline exam 293. Follow the first rulebook on pages 1–5. Pay the application fee within the application window.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=YcnJ6eLbmf8tBrh3Q3Z+yA==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2027-01-03T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": 25000,
+    "feesNote": "₹250 processing fee payable on MPOnline. Check the receipt before paying again.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Electrical Engineering degree and marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "Work experience certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Include equivalent post details and at least ten years of experience, especially in electrical works for roads, bridges, infrastructure or utility shifting.",
+        "when": null
+      },
+      {
+        "slot": "postgraduate",
+        "label": "Postgraduate degree or marksheets",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If claiming additional qualification marks.",
+        "when": null
+      },
+      {
+        "slot": "retirement",
+        "label": "Retirement or service record",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If claiming preference based on previous government or public sector service.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original education and experience certificates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Bring these with your original proof of age and applicable category documents to the interview.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer’s no-objection certificate",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For candidates in government, semi-government or public sector employment.",
+        "when": null
+      },
+      {
+        "slot": "affidavit",
+        "label": "Declaration about pending cases and past employment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The interview panel takes this affidavit.",
+        "when": null
+      },
+      {
+        "slot": "status",
+        "label": "Affidavit or certificate of widowhood or divorce",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Only where applicable.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-computer-technician-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC recruitment 2026",
+    "post": "Computer Technician",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/26 · MPOnline 293",
+    "qualification": "Computer Science graduate with at least 60% marks (50% for SC/ST) and five years of relevant experience. Maximum age 40 on 1 July 2026, subject to the relaxations in section 5.2.",
+    "instructions": "Select Computer Technician under MPOnline exam 293. Follow pages 1–5 of the rulebook. Pay the application fee within the application window.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=YcnJ6eLbmf8tBrh3Q3Z+yA==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2027-01-03T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": 25000,
+    "feesNote": "₹250 processing fee payable on MPOnline. Check the receipt before paying again.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Computer Science degree and marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "experience",
+        "label": "Computer hardware and networking experience certificates",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Cover at least five years of hardware, software installation, LAN setup and troubleshooting.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a benchmark disability claim, use the prescribed certificate from the competent authority.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original education and experience certificates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Bring these with your original proof of age and applicable category documents to the interview.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "Employer’s no-objection certificate",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For candidates in government, semi-government or public sector employment.",
+        "when": null
+      },
+      {
+        "slot": "affidavit",
+        "label": "Declaration about pending cases and past employment",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "The interview panel takes this affidavit.",
+        "when": null
+      },
+      {
+        "slot": "status",
+        "label": "Affidavit or certificate of widowhood or divorce",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Only where applicable.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-manager-technical-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC recruitment 2026",
+    "post": "Manager · Technical",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/26 · MPOnline 293",
+    "qualification": "AICTE-approved BE or BTech in Civil Engineering with at least 60% marks (50% for SC/ST) and a qualifying GATE CE score in 2024, 2025 or 2026. Maximum age 35 on 1 July 2026 before applicable relaxations.",
+    "instructions": "Choose Manager (Technical) under MPOnline exam 293. Use the rulebook on pages 6–10. The signed acknowledgement, GATE documents and payment proof also go to the Chief General Manager (Admin.), MPRDC, 45-A Arera Hills, Bhopal. Confirm the delivery date on the portal.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=YcnJ6eLbmf8tBrh3Q3Z+yA==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2027-01-03T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": 25000,
+    "feesNote": "₹250 processing fee payable on MPOnline. Check the receipt before paying again.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "gate",
+        "label": "GATE CE registration number and scorecard",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the same qualifying year for both. Choose one of 2024, 2025 or 2026.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Civil Engineering degree and all marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Same photograph used for GATE",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Keep a print to attach to the signed acknowledgement slip.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "ncl",
+        "label": "Valid non-creamy layer certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For OBC candidates.",
+        "when": null
+      },
+      {
+        "slot": "ews",
+        "label": "EWS certificate in the prescribed format",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For an EWS claim.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a benchmark disability claim, use the prescribed certificate from the competent authority.",
+        "when": null
+      },
+      {
+        "slot": "ack",
+        "label": "Signed acknowledgement, payment proof and GATE copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "After applying, send these to MPRDC, 45-A Arera Hills, Bhopal. The notice lists 11 January 2027. Check for updates.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original age, degree, GATE and category documents",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "No-objection certificate for serving candidates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "character",
+        "label": "Character certificate from an eligible officer",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "See the document verification list on page 9.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "declaration",
+        "label": "Affidavit under section 8(l) and 8(m)",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mprdc-manager-electrical-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPRDC recruitment 2026",
+    "post": "Manager · Electrical",
+    "department": "MP Road Development Corporation",
+    "noticeNumber": "MPRDC/HR/377/26 · MPOnline 293",
+    "qualification": "AICTE-approved BE or BTech in Electrical Engineering with at least 60% marks (50% for SC/ST) and a qualifying GATE EE score in 2024, 2025 or 2026. Maximum age 35 on 1 July 2026 before applicable relaxations.",
+    "instructions": "Choose Manager (Electrical) under MPOnline exam 293. Use the rulebook on pages 6–10. The signed acknowledgement, GATE documents and payment proof also go to the Chief General Manager (Admin.), MPRDC, 45-A Arera Hills, Bhopal. Confirm the delivery date on the portal.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "apply": "https://iforms.mponline.gov.in/Form/Main?examId=YcnJ6eLbmf8tBrh3Q3Z+yA==",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-03T18:30:00Z",
+    "closesAt": "2027-01-03T18:29:59Z",
+    "informationOnly": false,
+    "portalFee": 25000,
+    "feesNote": "₹250 processing fee payable on MPOnline. Check the receipt before paying again.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "gate",
+        "label": "GATE EE registration number and scorecard",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the same qualifying year for both. Choose one of 2024, 2025 or 2026.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Electrical Engineering degree and all marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "dob",
+        "label": "Class 10 or 12 certificate showing date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "photo",
+        "label": "Same photograph used for GATE",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Keep a print to attach to the signed acknowledgement slip.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "Caste certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a reserved category claim. The issuing authority must be at least a Sub-Divisional Officer.",
+        "when": null
+      },
+      {
+        "slot": "ncl",
+        "label": "Valid non-creamy layer certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For OBC candidates.",
+        "when": null
+      },
+      {
+        "slot": "ews",
+        "label": "EWS certificate in the prescribed format",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For an EWS claim.",
+        "when": null
+      },
+      {
+        "slot": "domicile",
+        "label": "Madhya Pradesh domicile certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For reservation or state-specific benefits.",
+        "when": null
+      },
+      {
+        "slot": "disability",
+        "label": "Disability certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a benchmark disability claim, use the prescribed certificate from the competent authority.",
+        "when": null
+      },
+      {
+        "slot": "ack",
+        "label": "Signed acknowledgement, payment proof and GATE copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "After applying, send these to MPRDC, 45-A Arera Hills, Bhopal. The notice lists 11 January 2027. Check for updates.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original age, degree, GATE and category documents",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "noc",
+        "label": "No-objection certificate for serving candidates",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "character",
+        "label": "Character certificate from an eligible officer",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "See the document verification list on page 9.",
+        "when": null
+      },
+      {
+        "slot": "identity",
+        "label": "Photo ID and proof of permanent address",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "declaration",
+        "label": "Affidavit under section 8(l) and 8(m)",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "mpbdc-advisor-technical-2026",
+    "kind": "VACANCY",
+    "region": "MP",
+    "name": "MPBDC recruitment · Phase 19",
+    "post": "Advisor · Technical",
+    "department": "MP Building Development Corporation",
+    "noticeNumber": "9437/MPBDC/HR/2026 · MPOnline 294",
+    "qualification": "BE or BTech in Civil Engineering. Check the notice for the required government or PSU post, more than 30 years of experience, last pay level and maximum age of 64.",
+    "instructions": "The notice requires delivery to MPBDC Head Office, 16-A, CEDMAP Building, Arera Hills, Bhopal 462011 before the deadline. Confirm office hours and the application format with MPBDC.",
+    "source": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/294",
+    "apply": "https://iforms.mponline.gov.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-11-30T18:30:00Z",
+    "closesAt": "2026-12-25T18:29:59Z",
+    "informationOnly": true,
+    "portalFee": null,
+    "feesNote": "Confirm the delivery arrangements with MPBDC.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "application",
+        "label": "Completed MPBDC application",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Use the format specified by MPBDC.",
+        "when": null
+      },
+      {
+        "slot": "degree",
+        "label": "Civil Engineering degree and qualification records",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "service",
+        "label": "Service and experience records",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Show the eligible post and more than 30 years of relevant work.",
+        "when": null
+      },
+      {
+        "slot": "pay",
+        "label": "Evidence of last pay level",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "The notice specifies Level 16 or above.",
+        "when": null
+      },
+      {
+        "slot": "age",
+        "label": "Proof of age",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "reports",
+        "label": "Confidential reports for the last five years",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Follow the official delivery instructions for these records.",
+        "when": null
+      },
+      {
+        "slot": "originals",
+        "label": "Original qualification documents for verification",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds-1-2027-afa",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "Combined Defence Services I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Air Force Academy · Pre-Flying",
+    "noticeNumber": "04/2027",
+    "qualification": "A recognised degree with Physics and Mathematics at 10+2, or a Bachelor of Engineering. Check age and flying eligibility in the notice.",
+    "instructions": "Check the notice for the age, service preference and qualification rules for this academy.",
+    "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹200 for this round. Women and SC/ST candidates were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Degree or provisional certificate and semester marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Final-year applicants should check the deadline for proof of passing.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "college",
+        "label": "Bonafide certificate from the university or college",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For final-year applicants attending the SSB interview.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Matriculation and degree records with copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Take marksheets for all years or semesters to the SSB.",
+        "when": null
+      },
+      {
+        "slot": "subjects",
+        "label": "Class 12 marksheet showing Physics and Mathematics",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If required for your route to eligibility.",
+        "when": null
+      },
+      {
+        "slot": "pilot",
+        "label": "Valid DGCA commercial pilot licence",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "If claiming the pilot age relaxation.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds-1-2027-ota-men",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "Combined Defence Services I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Officers’ Training Academy · SSC Men",
+    "noticeNumber": "04/2027",
+    "qualification": "A recognised degree or equivalent. Check the SSC Men age and marital status rules in section 3.",
+    "instructions": "Check the notice for the age, service preference and qualification rules for this academy.",
+    "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹200 for this round. Women and SC/ST candidates were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Degree or provisional certificate and semester marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Final-year applicants should check the deadline for proof of passing.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "college",
+        "label": "Bonafide certificate from the university or college",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For final-year applicants attending the SSB interview.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Matriculation and degree records with copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Take marksheets for all years or semesters to the SSB.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds-1-2027-ota-women",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "Combined Defence Services I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Officers’ Training Academy · SSC Women",
+    "noticeNumber": "04/2027",
+    "qualification": "A recognised degree or equivalent. Check the SSC Women age and marital status rules in section 3.",
+    "instructions": "Check the notice for the age, service preference and qualification rules for this academy.",
+    "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹200 for this round. Women and SC/ST candidates were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "qualification",
+        "label": "Degree or provisional certificate and semester marksheets",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Final-year applicants should check the deadline for proof of passing.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "college",
+        "label": "Bonafide certificate from the university or college",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For final-year applicants attending the SSB interview.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Matriculation and degree records with copies",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "Take marksheets for all years or semesters to the SSB.",
+        "when": null
+      },
+      {
+        "slot": "status",
+        "label": "Divorce documents",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For candidates applying under the divorcee provision.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-nda-1-2027-army",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "National Defence Academy and Naval Academy I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Army Wing",
+    "noticeNumber": "03/2027",
+    "qualification": "Class 12 or equivalent. Candidates appearing for Class 12 could also apply. Check the notice for age, marital status and physical standards.",
+    "instructions": "Check service preferences and the deadlines for producing original certificates.",
+    "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹100 for this round. Women, SC/ST candidates and eligible wards under section 4, note 2 were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "school",
+        "label": "Class 12 or equivalent certificate or marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Students appearing for Class 12 should check the proof deadlines for this round.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "SC or ST certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a relevant category or fee exemption claim.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fee-proof",
+        "label": "Fee exemption certificate from the principal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For eligible wards of service personnel studying at the military or Sainik schools specified in the notice.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Original matriculation and 10+2 certificates, with one copy each",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For the SSB selection process.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-nda-1-2027-navy",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "National Defence Academy and Naval Academy I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Navy Wing · Executive",
+    "noticeNumber": "03/2027",
+    "qualification": "Class 12 with Physics, Chemistry and Mathematics. Candidates appearing for Class 12 could also apply. Check the notice for age, marital status and physical standards.",
+    "instructions": "Check service preferences and the deadlines for producing original certificates.",
+    "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹100 for this round. Women, SC/ST candidates and eligible wards under section 4, note 2 were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "school",
+        "label": "Class 12 with Physics, Chemistry and Mathematics certificate or marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Students appearing for Class 12 should check the proof deadlines for this round.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "SC or ST certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a relevant category or fee exemption claim.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fee-proof",
+        "label": "Fee exemption certificate from the principal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For eligible wards of service personnel studying at the military or Sainik schools specified in the notice.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Original matriculation and 10+2 certificates, with one copy each",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For the SSB selection process.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-nda-1-2027-air",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "National Defence Academy and Naval Academy I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Air Force Wing · Flying and Ground Duties",
+    "noticeNumber": "03/2027",
+    "qualification": "Class 12 with Physics, Chemistry and Mathematics. Candidates appearing for Class 12 could also apply. Check the notice for age, marital status and physical standards.",
+    "instructions": "Check service preferences and the deadlines for producing original certificates.",
+    "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹100 for this round. Women, SC/ST candidates and eligible wards under section 4, note 2 were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "school",
+        "label": "Class 12 with Physics, Chemistry and Mathematics certificate or marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Students appearing for Class 12 should check the proof deadlines for this round.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "SC or ST certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a relevant category or fee exemption claim.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fee-proof",
+        "label": "Fee exemption certificate from the principal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For eligible wards of service personnel studying at the military or Sainik schools specified in the notice.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Original matriculation and 10+2 certificates, with one copy each",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For the SSB selection process.",
+        "when": null
+      }
+    ]
+  },
+  {
+    "id": "upsc-nda-1-2027-naval",
+    "kind": "VACANCY",
+    "region": "CENTRAL",
+    "name": "National Defence Academy and Naval Academy I 2027",
+    "department": "Union Public Service Commission",
+    "post": "Naval Academy · 10+2 Cadet Entry",
+    "noticeNumber": "03/2027",
+    "qualification": "Class 12 with Physics, Chemistry and Mathematics. Candidates appearing for Class 12 could also apply. Check the notice for age, marital status and physical standards.",
+    "instructions": "Check service preferences and the deadlines for producing original certificates.",
+    "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+    "apply": "https://upsconline.nic.in/",
+    "verifiedOn": "2026-12-24",
+    "opensAt": "2026-12-01T18:30:00Z",
+    "closesAt": "2026-12-24T12:30:00Z",
+    "informationOnly": false,
+    "portalFee": null,
+    "feesNote": "₹100 for this round. Women, SC/ST candidates and eligible wards under section 4, note 2 were exempt.",
+    "fields": [],
+    "documents": [
+      {
+        "slot": "photo",
+        "label": "Recent passport photo",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "signature",
+        "label": "Signature sheet",
+        "need": "REQUIRED",
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Three signatures in black ink, one below another on plain white paper.",
+        "when": null
+      },
+      {
+        "slot": "dob-proof",
+        "label": "Proof of date of birth",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "school",
+        "label": "Class 12 with Physics, Chemistry and Mathematics certificate or marksheet",
+        "need": "REQUIRED",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "Students appearing for Class 12 should check the proof deadlines for this round.",
+        "when": null
+      },
+      {
+        "slot": "category",
+        "label": "SC or ST certificate",
+        "need": "OPTIONAL",
+        "formats": [
+          "PDF",
+          "JPG",
+          "PNG"
+        ],
+        "maxKB": null,
+        "hint": "For a relevant category or fee exemption claim.",
+        "when": null
+      },
+      {
+        "slot": "live",
+        "label": "Capture a live photo on the UPSC portal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "gov-id",
+        "label": "Keep the same government photo ID for your profile and exam",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": null,
+        "when": null
+      },
+      {
+        "slot": "fee-proof",
+        "label": "Fee exemption certificate from the principal",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For eligible wards of service personnel studying at the military or Sainik schools specified in the notice.",
+        "when": null
+      },
+      {
+        "slot": "ssb",
+        "label": "Original matriculation and 10+2 certificates, with one copy each",
+        "need": "VERIFY",
+        "formats": [],
+        "maxKB": null,
+        "hint": "For the SSB selection process.",
+        "when": null
+      }
+    ]
+  }
+]

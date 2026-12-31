@@ -1,0 +1,764 @@
+@container shop (min-width:1000px) {
+  .jobtable td {
+    height: 57px;
+  }
+  .jobtable th {
+    height: 44px;
+  }
+  .queue-head h1 {
+    font-size: 30px;
+  }
+  .queue-head,
+  .setting-top {
+    margin-top: 5px;
+  }
+  .workarea {
+    padding-top: 32px;
+  }
+  .panel {
+    min-height: 116px;
+  }
+  .queue-foot {
+    margin-top: 16px;
+  }
+  .table-title {
+    margin: 26px 0 15px;
+  }
+  .main-tab {
+    font-size: 14.5px;
+  }
+}
+@container shop (max-width:920px) {
+  .columns {
+    gap: 16px;
+    grid-template-columns: minmax(0, 1fr) minmax(255px, 33%);
+  }
+  .box {
+    padding: 17px;
+  }
+  .specgrid {
+    gap: 7px;
+  }
+  .specgrid dt {
+    font-size: 12px;
+  }
+  .specgrid dd {
+    font-size: 13px;
+  }
+  .sidepanel .timeline li {
+    font-size: 12.5px;
+    gap: 8px;
+  }
+  .sidepanel .timeline time {
+    font-size: 10px;
+  }
+  .shop-fields {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 10px;
+  }
+  .size-btn {
+    padding: 6px 8px;
+  }
+  .paper-sizes > div {
+    gap: 5px;
+  }
+  .qrbuttons {
+    flex-direction: column;
+  }
+  .qrbuttons .btn.small {
+    width: 100%;
+  }
+}
+@container shop (max-width:910px) {
+  .topbar,
+  .workarea {
+    padding-inline: 21px;
+  }
+  .topbar {
+    gap: 25px;
+    height: 61px;
+  }
+  .topbar nav {
+    gap: 22px;
+  }
+  .main-tab {
+    font-size: 13px;
+  }
+  .account {
+    gap: 9px;
+  }
+  .identity {
+    gap: 7px;
+  }
+  .identity .trunc {
+    max-width: 118px;
+  }
+  .panels {
+    gap: 12px;
+    margin-top: 19px;
+  }
+  .panel {
+    min-height: 95px;
+    padding: 13px 7%;
+  }
+  .panel span > span {
+    font-size: 13px;
+  }
+  .panel .vignette {
+    width: clamp(48px, 8cqi, 68px);
+  }
+  .jobtable th,
+  .jobtable td {
+    padding-inline: 9px;
+  }
+  .jobtable td:first-child,
+  .jobtable th:first-child {
+    padding-left: 17px;
+  }
+  .jobtable td:last-child {
+    padding-right: 10px;
+  }
+  .queue-head h1 {
+    font-size: 25px;
+  }
+  .job-file .file-label {
+    gap: 9px;
+  }
+  .job-file .file-label .btn {
+    padding-inline: 11px;
+  }
+  .work .file-section {
+    gap: 12px;
+  }
+  .shop-brand .logotype {
+    font-size: 20px;
+  }
+}
+@container shop (max-width:795px) {
+  .main-tab svg,
+  .account .divider {
+    display: none;
+  }
+  .identity .trunc {
+    max-width: 109px;
+  }
+  .main-tab {
+    font-size: 13px;
+  }
+  .topbar nav {
+    gap: 20px;
+  }
+  .topbar .logotype {
+    font-size: 20px;
+  }
+  .panel .vignette {
+    width: 51px;
+  }
+  .panel > span {
+    gap: 7px;
+  }
+}
+@container shop (max-width:790px) {
+  .settings-layout {
+    grid-template-columns: minmax(0, 1fr) 210px;
+  }
+  .shop-fields {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .shop-fields label,
+  .lim {
+    font-size: 12.5px;
+    gap: 5px;
+  }
+  .settings-form .box {
+    padding: 15px;
+  }
+  .settings-form .toggle-row {
+    padding-block: 11px;
+  }
+  .settings-form .toggle-row:last-child {
+    padding-bottom: 0;
+  }
+  .qrframe {
+    width: 136px;
+  }
+  .shopurl {
+    font-size: 11.5px;
+  }
+  .shop-fields input {
+    font-size: 12.5px;
+    padding: 8px 9px;
+  }
+  .paper-sizes {
+    margin-top: 13px;
+  }
+  .specgrid {
+    gap: 7px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: row;
+  }
+  .job-file .file-label h3 {
+    font-size: 14px;
+  }
+  .sign-side {
+    padding: 25px;
+  }
+  .signin h1 {
+    font-size: 25px;
+  }
+  .signin .auth {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .signin > p {
+    font-size: 14px;
+  }
+}
+@container shop (max-width:680px) {
+  .topbar {
+    gap: 16px;
+  }
+  .identity .trunc,
+  .identity > svg {
+    display: none;
+  }
+  .queue-head {
+    gap: 10px;
+  }
+  .topbar nav {
+    gap: 15px;
+  }
+  .panels {
+    gap: 9px;
+  }
+  .panel {
+    min-height: 90px;
+    padding: 12px;
+  }
+  .panel span span {
+    font-size: 12px;
+    line-height: 1.24;
+  }
+  .panel .vignette {
+    width: 43px;
+  }
+  .jobtable {
+    font-size: 12.5px;
+  }
+  .jobtable td {
+    height: 52px;
+  }
+  .jobtable td,
+  .jobtable th {
+    padding-inline: 6px;
+  }
+  .jobtable .jobcode {
+    font-size: 12.5px;
+  }
+  .jobtable .openorder span {
+    display: none;
+  }
+  .jobtable .openorder .compact-print {
+    display: inline;
+  }
+  .jobtable .status {
+    font-size: 12px;
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .qrbox .qrbuttons {
+    flex-direction: row;
+  }
+  .qrbox .btn.small {
+    width: auto;
+  }
+  .shop-fields {
+    grid-template-columns: 1fr 1.25fr;
+  }
+  .specgrid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+  }
+  .settings-layout {
+    gap: 13px;
+  }
+  .detail-top .row h1 {
+    font-size: 22px;
+  }
+  .detail-top {
+    margin-bottom: 18px;
+  }
+  .detail-top .meta {
+    font-size: 12px;
+  }
+  .login {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .welcome-art {
+    padding: 20px;
+    min-height: 240px;
+  }
+  .welcome-art .press {
+    width: 310px;
+    max-height: 100%;
+  }
+  .sign-side {
+    align-items: start;
+    padding: 37px 24px;
+  }
+  .login .swatches {
+    display: none;
+  }
+  .signin .logotype {
+    margin-bottom: 28px;
+  }
+  .signin .auth {
+    font-size: 14px;
+  }
+  .signin h1 {
+    font-size: 26px;
+  }
+  .signin > p {
+    font-size: 14px;
+  }
+  .shop-brand .logotype {
+    font-size: 19px;
+  }
+  .work .sidepanel {
+    position: static;
+  }
+  .work .sidepanel .timeline {
+    display: grid;
+    margin: 10px 0;
+  }
+  .work .sidepanel .timeline li {
+    min-height: 38px;
+  }
+  .work .panel-actions {
+    border-top: 1px solid var(--rule);
+    padding-top: 14px;
+  }
+  .work .panel-actions .btn {
+    min-height: 45px;
+  }
+  .jobtable .openorder {
+    min-width: 32px;
+    justify-content: flex-end;
+  }
+  .sheet {
+    padding: 19px;
+  }
+  .sheet .ask-btns .btn {
+    flex: 1;
+    white-space: normal;
+  }
+  .work .sign-side .signin {
+    max-width: 380px;
+  }
+  .queue-foot {
+    flex-wrap: wrap;
+  }
+}
+@container shop (max-width:560px) {
+  .topbar,
+  .workarea {
+    padding-inline: 16px;
+  }
+  .topbar {
+    height: 101px;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .shop-brand,
+  .account {
+    height: 57px;
+  }
+  .topbar nav {
+    height: 44px;
+    width: 100%;
+    order: 3;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .main-tab {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .main-tab svg {
+    display: block;
+    width: 15px;
+  }
+  .account {
+    margin-left: auto;
+    gap: 9px;
+  }
+  .account .trunc {
+    display: block;
+    max-width: 105px;
+    font-size: 12px;
+  }
+  .identity .avatar {
+    display: none;
+  }
+  .identity > svg {
+    display: block;
+  }
+  .topbar .divider {
+    display: block;
+  }
+  .workarea {
+    padding-block: 19px 27px;
+  }
+  .queue-head {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .lookup {
+    width: 100%;
+  }
+  .lookup label {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+  .panels {
+    margin-top: 14px;
+    gap: 7px;
+  }
+  .panel {
+    min-height: 93px;
+    padding: 12px 10px;
+    align-items: flex-start;
+    position: relative;
+    border-radius: 11px;
+  }
+  .panel > span {
+    font-size: 12px;
+    letter-spacing: -0.22px;
+    gap: 9px;
+  }
+  .panel b {
+    font-size: 22px;
+  }
+  .panel .vignette {
+    position: absolute;
+    right: 7px;
+    top: 9px;
+    width: 33px;
+  }
+  .panel span span {
+    line-height: 1.23;
+  }
+  .table-title {
+    margin: 19px 0 12px;
+  }
+  .table-title h2 {
+    font-size: 15px;
+  }
+  .jobtable,
+  .jobtable tbody {
+    display: block;
+  }
+  .jobtable thead {
+    display: none;
+  }
+  .jobtable tr {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    align-items: center;
+    gap: 4px 14px;
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .jobtable tr:last-child {
+    border-bottom: 0;
+  }
+  .jobtable td,
+  .jobtable td:first-child,
+  .jobtable td:last-child {
+    display: block;
+    border: 0;
+    height: auto;
+    padding: 0;
+  }
+  .jobtable td:nth-child(1) {
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .jobtable td:nth-child(2) {
+    grid-row: 2;
+    grid-column: 1;
+  }
+  .jobtable td:nth-child(3) {
+    grid-row: 2;
+    grid-column: 2;
+    justify-self: start;
+  }
+  .jobtable td:nth-child(4) {
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: start;
+  }
+  .jobtable td:nth-child(5) {
+    grid-row: 1/3;
+    grid-column: 3;
+    justify-self: end;
+  }
+  .jobtable .jobcode {
+    font-size: 13.5px;
+  }
+  .jobtable .filecount svg {
+    display: none;
+  }
+  .jobtable .status {
+    padding: 4px 7px;
+    font-size: 11.5px;
+  }
+  .jobtable .openorder {
+    padding: 10px 0 10px 4px;
+    min-height: 42px;
+    gap: 4px;
+    font-size: 12.5px;
+  }
+  .jobtable .when,
+  .filecount {
+    font-size: 12px;
+  }
+  .detail-top .between,
+  .setting-top {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .detail-top .row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .detail-top .row h1,
+  .setting-top h1 {
+    font-size: 21px;
+  }
+  .detail-top .row .status {
+    font-size: 11px;
+  }
+  .setting-top .btn {
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+  .file-section h2 {
+    font-size: 15px;
+  }
+  .specgrid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 10px;
+    padding-top: 11px;
+    margin-top: 13px;
+  }
+  .specgrid dt {
+    font-size: 11.5px;
+  }
+  .specgrid dd {
+    font-size: 12.5px;
+    margin-top: 1px;
+  }
+  .job-file .file-label .btn {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+  .job-file .file-label {
+    gap: 9px;
+  }
+  .shop-fields {
+    grid-template-columns: 1fr;
+  }
+  .shop-fields input {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .paper-sizes {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .paper-sizes > div {
+    justify-content: flex-start;
+  }
+  .settings-layout .limits {
+    gap: 9px;
+  }
+  .setuphead {
+    height: 57px;
+  }
+  .workarea {
+    padding-bottom: 40px;
+  }
+  .work .file-section .hint {
+    margin-top: 3px;
+  }
+  .jobtable .filecount {
+    display: flex;
+    gap: 4px;
+  }
+  .work .queue-head h1 {
+    font-size: 25px;
+  }
+  .work .main-tab,
+  .work .identity {
+    min-height: 42px;
+  }
+  .work .search input {
+    font-size: 16px;
+  }
+  .search {
+    height: 42px;
+  }
+  .search input::placeholder {
+    font-size: 14px;
+  }
+  .work .lookup .iconbtn {
+    height: 42px;
+    width: 42px;
+  }
+  .work .toggle-row {
+    min-height: 50px;
+  }
+  .work .savebar {
+    justify-content: space-between;
+  }
+  .work .size-btn {
+    min-height: 36px;
+  }
+  .work .setting-top .btn {
+    min-height: 36px;
+  }
+  .detail-top .between .row {
+    min-width: 0;
+  }
+  .workarea :is(button, input, textarea, select, a) {
+    scroll-margin-top: 120px;
+  }
+  .settings-fields {
+    width: 100%;
+  }
+  .work .sidepanel .timeline time {
+    font-size: 11.5px;
+  }
+}
+@container shop (max-width:360px) {
+  .lookup {
+    gap: 5px;
+  }
+  .work .lookup .iconbtn {
+    width: 36px;
+  }
+  .lookup:has(.queue-filter) .search svg {
+    display: none;
+  }
+  .search {
+    gap: 4px;
+    padding-inline: 6px;
+  }
+  .main-tab svg,
+  .identity > svg {
+    display: none;
+  }
+  .topbar .logotype {
+    font-size: 18px;
+  }
+  .account {
+    gap: 5px;
+  }
+  .account .trunc {
+    max-width: 82px;
+  }
+  .setting-top .btn.small {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .setting-top h1 {
+    font-size: 19px;
+  }
+  .panel .vignette {
+    width: 27px;
+  }
+  .signin .auth {
+    font-size: 13px;
+    white-space: normal;
+  }
+  .sidepanel,
+  .job-file {
+    padding: 13px;
+  }
+  .topbar,
+  .workarea {
+    padding-inline: 13px;
+  }
+  .savebar {
+    gap: 4px;
+  }
+  .savebar .btn {
+    font-size: 13px;
+    padding-inline: 9px;
+  }
+  .shop-brand .logotype {
+    font-size: 18px;
+  }
+  .identity .trunc {
+    max-width: 85px;
+  }
+  .work .savebar .btn {
+    padding-inline: 8px;
+  }
+  .work .job-file .file-label .btn {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .work .jobtable tr {
+    column-gap: 9px;
+  }
+  .work .jobtable .status {
+    font-size: 11px;
+  }
+}
+@container shop (max-width:320px) {
+  .account .trunc,
+  .account .divider {
+    display: none;
+  }
+  .identity .avatar {
+    display: inline-grid;
+  }
+  .jobtable tr {
+    padding-inline: 8px;
+  }
+  .table-title {
+    flex-wrap: wrap;
+  }
+  .work .jobtable tr {
+    column-gap: 6px;
+  }
+  .work .savebar .btn {
+    font-size: 12px;
+  }
+  .panel .vignette {
+    width: 23px;
+    right: 4px;
+  }
+  .qrbuttons .btn {
+    flex: 1;
+  }
+  .topbar nav {
+    gap: 6px;
+  }
+}
+
+@media (max-height: 640px) {
+  .work .sidepanel,
+  .work .desk-head {
+    position: static;
+  }
+}

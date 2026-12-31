@@ -1,0 +1,33 @@
+# The backend runs on this host. Only it gets the temporary converter credentials.
+services:
+  office:
+    image: gotenberg/gotenberg:9.16.0-libreoffice
+    env_file: ./office.properties
+    environment:
+      GOTENBERG_API_BASIC_AUTH_USERNAME: printdrop
+      GOTENBERG_API_BASIC_AUTH_PASSWORD: ${PRINTDROP_OFFICE_PASSWORD:?}
+    ports:
+      - "127.0.0.1:${PRINTDROP_OFFICE_PORT:-0}:3000"
+    networks: [conversion]
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=384m,mode=1777
+      - /home/gotenberg:rw,nosuid,nodev,noexec,size=64m,uid=1001,gid=1001,mode=700
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 1g
+    memswap_limit: 1g
+    pids_limit: 128
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "--max-time", "3", "http://127.0.0.1:3000/health"]
+      interval: 5s
+      start_interval: 1s
+      start_period: 10s
+      timeout: 4s
+      retries: 5
+
+networks:
+  conversion:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_ip_masquerade: "false"

@@ -1,0 +1,45 @@
+name: printdrop-local
+services:
+  mysql:
+    image: mysql:9.7.0
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:?}
+      MYSQL_USER: ${DB_USER:?}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?}
+    ports:
+      - "127.0.0.1:${DB_PORT:-3308}:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql -h 127.0.0.1 -u "$$MYSQL_USER" "$$MYSQL_DATABASE" -e "SELECT 1"']
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  storage:
+    image: chrislusf/seaweedfs:4.59
+    command:
+      - mini
+      - -dir=/data
+      - -admin.ui=false
+      - -mq.broker=false
+      - -s3.iam=false
+      - -s3.allowedOrigins=http://127.0.0.1:5174
+      - -bucket=printdrop-files
+    environment:
+      AWS_ACCESS_KEY_ID: ${S3_ACCESS_KEY:?}
+      AWS_SECRET_ACCESS_KEY: ${S3_SECRET_KEY:?}
+    ports:
+      - "127.0.0.1:8333:8333"
+    volumes:
+      - documents:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:9333/cluster/status"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+volumes:
+  mysql-data:
+  documents:
